@@ -11,19 +11,19 @@
 
 <p align="center">
   <a href="https://opensci.icu/">在线演示</a> ·
-  <a href="https://neiyako.github.io/opensci-presentation/">Pages 镜像</a> ·
+  <a href="https://neiyako.github.io/opensci-skills/">Pages 镜像</a> ·
   <a href="README.md">English</a> ·
   <a href="docs/zh-CN/install.md">文档</a> ·
   <a href="#安装为-agent-skill">安装</a> ·
   <a href="https://opensci.icu/gallery.html">动效库</a> ·
-  <a href="https://github.com/Neiyako/opensci-presentation">GitHub</a>
+  <a href="https://github.com/Neiyako/opensci-skills">GitHub</a>
 </p>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/Neiyako/opensci-presentation?color=0d5c50" alt="License: MIT" /></a>
-  <a href="https://github.com/Neiyako/opensci-presentation/releases"><img src="https://img.shields.io/github/v/release/Neiyako/opensci-presentation?color=b8412a" alt="Latest release" /></a>
-  <a href="https://github.com/Neiyako/opensci-presentation/actions/workflows/ci.yml"><img src="https://github.com/Neiyako/opensci-presentation/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
-  <a href="https://github.com/Neiyako/opensci-presentation/stargazers"><img src="https://img.shields.io/github/stars/Neiyako/opensci-presentation?color=c58a2e" alt="GitHub stars" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/Neiyako/opensci-skills?color=0d5c50" alt="License: MIT" /></a>
+  <a href="https://github.com/Neiyako/opensci-skills/releases"><img src="https://img.shields.io/github/v/release/Neiyako/opensci-skills?color=b8412a" alt="Latest release" /></a>
+  <a href="https://github.com/Neiyako/opensci-skills/actions/workflows/ci.yml"><img src="https://github.com/Neiyako/opensci-skills/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
+  <a href="https://github.com/Neiyako/opensci-skills/stargazers"><img src="https://img.shields.io/github/stars/Neiyako/opensci-skills?color=c58a2e" alt="GitHub stars" /></a>
 </p>
 
 <p align="center">

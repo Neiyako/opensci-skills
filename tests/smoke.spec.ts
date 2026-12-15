@@ -257,7 +257,7 @@ test('landing: index loads and preview tabs switch', async ({ page }) => {
   );
 
   await expect(page.locator('.spec__list li')).toHaveCount(9);
-  await expect(page.locator('.skills__list .skill')).toHaveCount(22);
+  await expect(page.locator('.skills__list .skill')).toHaveCount(23);
 });
 
 test('landing: no horizontal overflow at desktop and mobile widths', async ({ page }) => {
@@ -315,7 +315,7 @@ test('landing: English page mirrors the Chinese entry and links back', async ({ 
   );
   await expect(page.locator('.field-index .index-card')).toHaveCount(4);
   await expect(page.locator('.engine-card')).toHaveCount(6);
-  await expect(page.locator('.skills__list .skill')).toHaveCount(22);
+  await expect(page.locator('.skills__list .skill')).toHaveCount(23);
 });
 
 test.describe('landing engine and mobile menu', () => {

@@ -56,6 +56,10 @@ for (const file of htmlFiles) {
   for (const match of html.matchAll(/\b(?:href|src)="(https?:\/\/(?:localhost|127\.0\.0\.1)[^"]*)"/gi)) {
     failures.push(`${rel}: development host in asset attribute: ${match[1]}`);
   }
+
+  for (const match of html.matchAll(/\b(?:href|src)="(\/(?!\/)[^"]*)"/g)) {
+    failures.push(`${rel}: root-absolute local URL breaks subpath mirror: ${match[1]}`);
+  }
 }
 
 const sitemap = await readFile(join(ROOT, 'sitemap.xml'), 'utf8');
@@ -86,5 +90,5 @@ if (failures.length > 0) {
 }
 
 console.log(
-  `Links: PASS (${pageCount} pages, ${linkCount} local links, ${locs.length} sitemap URLs, 0 development hosts)`,
+  `Links: PASS (${pageCount} pages, ${linkCount} local links, ${locs.length} sitemap URLs, 0 development hosts, 0 root-absolute local URLs)`,
 );

@@ -16,23 +16,43 @@ Disallow: /presenter.html
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /presenter.html
 
 User-agent: ClaudeBot
 Allow: /
 Disallow: /presenter.html
 
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /presenter.html
+
+User-agent: Claude-User
+Allow: /
+Disallow: /presenter.html
+
 User-agent: Claude-Web
 Allow: /
+Disallow: /presenter.html
 
 User-agent: PerplexityBot
 Allow: /
 Disallow: /presenter.html
 
+User-agent: Perplexity-User
+Allow: /
+Disallow: /presenter.html
+
 User-agent: Google-Extended
 Allow: /
+Disallow: /presenter.html
 
 User-agent: Applebot-Extended
 Allow: /
+Disallow: /presenter.html
+
+User-agent: CCBot
+Allow: /
+Disallow: /presenter.html
 
 Sitemap: https://opensci.icu/sitemap.xml
 
