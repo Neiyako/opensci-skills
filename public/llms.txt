@@ -3,7 +3,7 @@
 > OpenSci Presentation is an open-source (MIT) presentation design system for research, engineering and product narratives. It ships as an Agent Skill (1 director plus 22 specialist skills) and as a runnable Vite project with seven complete deck entries. Every slide is real DOM; charts, Three.js scenes, motion and interactions are code. Each release is verified in a real browser, and the verification evidence is kept in the repository.
 
 Canonical site: https://opensci.icu/
-Repository: https://github.com/Neiyako/opensci-presentation
+Repository: https://github.com/Neiyako/opensci-skills
 License: MIT (https://opensci.icu/LICENSE)
 
 ## Key facts

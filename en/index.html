@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="OpenSci Presentation is an open-source (MIT) AI-native presentation design system for research, engineering and product decks: 23 agent skills, 7 runnable demos, Three.js scenes, a motion engine and browser-verified QA."
+      content="Open-source (MIT) AI-native presentation design system: 23 agent skills, 7 runnable demos, Three.js scenes, a motion engine and browser-verified QA."
     />
     <meta name="theme-color" content="#f1ead9" />
     <link rel="canonical" href="https://opensci.icu/en/" />
@@ -20,10 +20,11 @@
     <meta property="og:title" content="OpenSci Presentation — Beyond Slides. Beyond Static Pages." />
     <meta
       property="og:description"
-      content="23 agent skills, 7 runnable demos, Three.js scenes and a motion engine. An open-source AI-native presentation design system from content analysis to browser-verified delivery."
+      content="23 agent skills, 7 runnable demos, Three.js scenes and a motion engine — an open-source AI-native presentation design system."
     />
     <meta property="og:url" content="https://opensci.icu/en/" />
     <meta property="og:image" content="https://opensci.icu/og/opensci-og.png" />
+    <meta property="og:image:type" content="image/png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="OpenSci Presentation — Beyond Slides. Beyond Static Pages." />
@@ -34,6 +35,7 @@
       content="An open-source, AI-native presentation design system for research, engineering and product narratives."
     />
     <meta name="twitter:image" content="https://opensci.icu/og/opensci-og.png" />
+    <meta name="twitter:image:alt" content="OpenSci Presentation — Beyond Slides. Beyond Static Pages." />
     <link rel="icon" href="/favicon.ico" sizes="32x32" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -48,7 +50,7 @@
             "name": "OpenSci Presentation",
             "url": "https://opensci.icu/",
             "logo": "https://opensci.icu/apple-touch-icon.png",
-            "sameAs": ["https://github.com/Neiyako/opensci-presentation"]
+            "sameAs": ["https://github.com/Neiyako/opensci-skills"]
           },
           {
             "@type": "WebSite",
@@ -64,8 +66,9 @@
             "name": "OpenSci Presentation",
             "applicationCategory": "DesignApplication",
             "operatingSystem": "Any (web browser)",
+            "softwareVersion": "3.0.0",
             "url": "https://opensci.icu/",
-            "codeRepository": "https://github.com/Neiyako/opensci-presentation",
+            "codeRepository": "https://github.com/Neiyako/opensci-skills",
             "license": "https://opensci.icu/LICENSE",
             "description": "An AI-native presentation design system for research, engineering and product narratives: 23 agent skills, a V3 deck runtime, a V5 motion engine, Three.js scenes, interaction components and browser-verified QA.",
             "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
@@ -83,10 +86,26 @@
             "@type": "SoftwareSourceCode",
             "@id": "https://opensci.icu/#source",
             "name": "opensci-presentation",
-            "codeRepository": "https://github.com/Neiyako/opensci-presentation",
+            "codeRepository": "https://github.com/Neiyako/opensci-skills",
             "programmingLanguage": ["TypeScript", "JavaScript", "CSS", "HTML"],
             "license": "https://opensci.icu/LICENSE",
             "author": { "@id": "https://opensci.icu/#organization" }
+          },
+          {
+            "@type": "ItemList",
+            "@id": "https://opensci.icu/en/#cases",
+            "name": "OpenSci Presentation cases",
+            "itemListOrder": "https://schema.org/ItemListOrderAscending",
+            "numberOfItems": 7,
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Microplastics at the Tidal Margin — research talk", "url": "https://opensci.icu/examples/scientific/" },
+              { "@type": "ListItem", "position": 2, "name": "ORCA-1 Autonomous Inspection Robot — engineering defense", "url": "https://opensci.icu/examples/robotics/" },
+              { "@type": "ListItem", "position": 3, "name": "Aperture Spatial Knowledge Desk — product narrative", "url": "https://opensci.icu/examples/product/" },
+              { "@type": "ListItem", "position": 4, "name": "A Deck Is Not a Template — system demo", "url": "https://opensci.icu/examples/journal/" },
+              { "@type": "ListItem", "position": 5, "name": "One World, Six Notations — signals and systems", "url": "https://opensci.icu/examples/signals/" },
+              { "@type": "ListItem", "position": 6, "name": "The Testimony of Images — editorial report", "url": "https://opensci.icu/examples/editorial/" },
+              { "@type": "ListItem", "position": 7, "name": "East China Temperatures 2024 — data field note", "url": "https://opensci.icu/examples/east-climate/" }
+            ]
           },
           {
             "@type": "FAQPage",
@@ -182,7 +201,7 @@
           <a class="masthead__lang" href="../" hreflang="zh-CN" lang="zh-CN">中文</a>
           <a
             class="masthead__github"
-            href="https://github.com/Neiyako/opensci-presentation"
+            href="https://github.com/Neiyako/opensci-skills"
             rel="noopener"
             >GitHub ↗</a
           >
@@ -238,7 +257,7 @@
             </div>
 
             <p class="hero__links mono">
-              <a href="https://github.com/Neiyako/opensci-presentation" rel="noopener">GitHub ↗</a>
+              <a href="https://github.com/Neiyako/opensci-skills" rel="noopener">GitHub ↗</a>
               <span aria-hidden="true">/</span>
               <a href="#skills">23 skills</a>
               <span aria-hidden="true">/</span>
@@ -292,6 +311,8 @@
                 alt="Estuarine microplastics research case cover"
                 width="1200"
                 height="675"
+                fetchpriority="high"
+                decoding="async"
               />
               <figcaption>
                 <span class="mono">A / RESEARCH</span>
@@ -364,7 +385,7 @@
             </ul>
             <div class="plate__actions">
               <a class="btn btn--field" href="../examples/scientific/">Open case<span aria-hidden="true">↗</span></a>
-              <a class="plate__source mono" href="https://github.com/Neiyako/opensci-presentation/tree/main/examples/scientific" rel="noopener">Source ↗</a>
+              <a class="plate__source mono" href="https://github.com/Neiyako/opensci-skills/tree/main/examples/scientific" rel="noopener">Source ↗</a>
               <span class="plate__dir mono">examples/scientific</span>
             </div>
           </div>
@@ -470,7 +491,7 @@
             </ul>
             <div class="plate__actions">
               <a class="btn btn--field" href="../examples/robotics/">Open case<span aria-hidden="true">↗</span></a>
-              <a class="plate__source mono" href="https://github.com/Neiyako/opensci-presentation/tree/main/examples/robotics" rel="noopener">Source ↗</a>
+              <a class="plate__source mono" href="https://github.com/Neiyako/opensci-skills/tree/main/examples/robotics" rel="noopener">Source ↗</a>
               <span class="plate__dir mono">examples/robotics</span>
             </div>
           </div>
@@ -493,7 +514,7 @@
             </ul>
             <div class="plate__actions">
               <a class="btn btn--field" href="../examples/product/">Open case<span aria-hidden="true">↗</span></a>
-              <a class="plate__source mono" href="https://github.com/Neiyako/opensci-presentation/tree/main/examples/product" rel="noopener">Source ↗</a>
+              <a class="plate__source mono" href="https://github.com/Neiyako/opensci-skills/tree/main/examples/product" rel="noopener">Source ↗</a>
               <span class="plate__dir mono">examples/product</span>
             </div>
           </div>
@@ -574,7 +595,7 @@
                 </ul>
                 <div class="index-card__links">
                   <a href="../examples/journal/">Live ↗</a>
-                  <a href="https://github.com/Neiyako/opensci-presentation/tree/main/examples/journal" rel="noopener">Source ↗</a>
+                  <a href="https://github.com/Neiyako/opensci-skills/tree/main/examples/journal" rel="noopener">Source ↗</a>
                 </div>
               </div>
             </article>
@@ -601,7 +622,7 @@
                 </ul>
                 <div class="index-card__links">
                   <a href="../examples/signals/">Live ↗</a>
-                  <a href="https://github.com/Neiyako/opensci-presentation/tree/main/examples/signals" rel="noopener">Source ↗</a>
+                  <a href="https://github.com/Neiyako/opensci-skills/tree/main/examples/signals" rel="noopener">Source ↗</a>
                 </div>
               </div>
             </article>
@@ -628,7 +649,7 @@
                 </ul>
                 <div class="index-card__links">
                   <a href="../examples/editorial/">Live ↗</a>
-                  <a href="https://github.com/Neiyako/opensci-presentation/tree/main/examples/editorial" rel="noopener">Source ↗</a>
+                  <a href="https://github.com/Neiyako/opensci-skills/tree/main/examples/editorial" rel="noopener">Source ↗</a>
                 </div>
               </div>
             </article>
@@ -655,7 +676,7 @@
                 </ul>
                 <div class="index-card__links">
                   <a href="../examples/east-climate/">Live ↗</a>
-                  <a href="https://github.com/Neiyako/opensci-presentation/tree/main/examples/east-climate" rel="noopener">Source ↗</a>
+                  <a href="https://github.com/Neiyako/opensci-skills/tree/main/examples/east-climate" rel="noopener">Source ↗</a>
                 </div>
               </div>
             </article>
@@ -820,7 +841,7 @@
               <a class="engine-card" href="../SKILL.md">
                 <span class="engine-card__num mono">06</span>
                 <h3>Agent Skills</h3>
-                <p>One main skill plus twenty-one specialists, read on demand instead of pasted into context.</p>
+                <p>One main skill plus twenty-two specialists, read on demand instead of pasted into context.</p>
                 <span class="engine-card__meta mono">23 SKILLS · ON DEMAND ↗</span>
               </a>
             </div>
@@ -1177,11 +1198,11 @@ npm run build   # dist/</code></pre>
               <a href="#skills"><span class="mono">02</span>Browse skills</a>
               <a href="../docs/install.md"><span class="mono">03</span>Install &amp; deploy</a>
               <a href="../docs/zh-CN/install.md" hreflang="zh-CN" lang="zh-CN"><span class="mono">04</span>中文文档</a>
-              <a href="https://github.com/Neiyako/opensci-presentation" rel="noopener"
+              <a href="https://github.com/Neiyako/opensci-skills" rel="noopener"
                 ><span class="mono">05</span>GitHub repository ↗</a
               >
               <a
-                href="https://github.com/Neiyako/opensci-presentation/blob/main/CONTRIBUTING.md"
+                href="https://github.com/Neiyako/opensci-skills/blob/main/CONTRIBUTING.md"
                 rel="noopener"
                 ><span class="mono">06</span>Contributing ↗</a
               >
@@ -1327,7 +1348,7 @@ npm run build   # dist/</code></pre>
           </div>
           <div>
             <p class="mono">PROJECT</p>
-            <a href="https://github.com/Neiyako/opensci-presentation" rel="noopener">GitHub ↗</a>
+            <a href="https://github.com/Neiyako/opensci-skills" rel="noopener">GitHub ↗</a>
             <a href="../README.md">README</a>
             <a href="#faq">FAQ</a>
             <a href="../CONTRIBUTING.md">Contributing</a>
@@ -1347,7 +1368,7 @@ npm run build   # dist/</code></pre>
         <span class="mono footer__base-links">
           <a href="https://opensci.icu/">LIVE DEMO</a> ·
           <a href="../" hreflang="zh-CN" lang="zh-CN">中文</a> ·
-          <a href="https://github.com/Neiyako/opensci-presentation" rel="noopener">GITHUB</a>
+          <a href="https://github.com/Neiyako/opensci-skills" rel="noopener">GITHUB</a>
         </span>
       </div>
     </footer>

@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="OpenSci Presentation 是一套开源（MIT）的 AI 原生演示设计系统：23 个 Agent Skills、7 个可运行案例、Three.js 与动效引擎，支持 Claude Code 等 Agent 安装，从内容分析一路做到浏览器验收。"
+      content="OpenSci Presentation 是开源（MIT）的 AI 原生演示设计系统：23 个 Agent Skills、7 个可运行案例、Three.js 与动效引擎，支持 Claude Code 等 Agent 安装。"
     />
     <meta name="theme-color" content="#f1ead9" />
     <link rel="canonical" href="https://opensci.icu/" />
@@ -24,6 +24,7 @@
     />
     <meta property="og:url" content="https://opensci.icu/" />
     <meta property="og:image" content="https://opensci.icu/og/opensci-og.png" />
+    <meta property="og:image:type" content="image/png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="OpenSci Presentation — Beyond Slides. Beyond Static Pages." />
@@ -31,9 +32,10 @@
     <meta name="twitter:title" content="OpenSci Presentation — Beyond Slides. Beyond Static Pages." />
     <meta
       name="twitter:description"
-      content="An open-source, AI-native presentation design system for research, engineering and product narratives."
+      content="23 个 Agent Skills、7 个可运行案例、Three.js 与动效引擎。一套从内容分析到浏览器验收的开源 AI 原生演示设计系统。"
     />
     <meta name="twitter:image" content="https://opensci.icu/og/opensci-og.png" />
+    <meta name="twitter:image:alt" content="OpenSci Presentation — Beyond Slides. Beyond Static Pages." />
     <link rel="icon" href="/favicon.ico" sizes="32x32" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -48,7 +50,7 @@
             "name": "OpenSci Presentation",
             "url": "https://opensci.icu/",
             "logo": "https://opensci.icu/apple-touch-icon.png",
-            "sameAs": ["https://github.com/Neiyako/opensci-presentation"]
+            "sameAs": ["https://github.com/Neiyako/opensci-skills"]
           },
           {
             "@type": "WebSite",
@@ -64,8 +66,9 @@
             "name": "OpenSci Presentation",
             "applicationCategory": "DesignApplication",
             "operatingSystem": "Any (web browser)",
+            "softwareVersion": "3.0.0",
             "url": "https://opensci.icu/",
-            "codeRepository": "https://github.com/Neiyako/opensci-presentation",
+            "codeRepository": "https://github.com/Neiyako/opensci-skills",
             "license": "https://opensci.icu/LICENSE",
             "description": "An AI-native presentation design system for research, engineering and product narratives: 23 agent skills, a V3 deck runtime, a V5 motion engine, Three.js scenes, interaction components and browser-verified QA.",
             "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
@@ -83,10 +86,26 @@
             "@type": "SoftwareSourceCode",
             "@id": "https://opensci.icu/#source",
             "name": "opensci-presentation",
-            "codeRepository": "https://github.com/Neiyako/opensci-presentation",
+            "codeRepository": "https://github.com/Neiyako/opensci-skills",
             "programmingLanguage": ["TypeScript", "JavaScript", "CSS", "HTML"],
             "license": "https://opensci.icu/LICENSE",
             "author": { "@id": "https://opensci.icu/#organization" }
+          },
+          {
+            "@type": "ItemList",
+            "@id": "https://opensci.icu/#cases",
+            "name": "OpenSci Presentation 案例",
+            "itemListOrder": "https://schema.org/ItemListOrderAscending",
+            "numberOfItems": 7,
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "潮汐边缘的微塑料 · 科研汇报", "url": "https://opensci.icu/examples/scientific/" },
+              { "@type": "ListItem", "position": 2, "name": "ORCA-1 智能巡检机器人 · 工程答辩", "url": "https://opensci.icu/examples/robotics/" },
+              { "@type": "ListItem", "position": 3, "name": "Aperture 空间知识工作台 · 产品叙事", "url": "https://opensci.icu/examples/product/" },
+              { "@type": "ListItem", "position": 4, "name": "演示不是模板 · 系统演示", "url": "https://opensci.icu/examples/journal/" },
+              { "@type": "ListItem", "position": 5, "name": "同一个世界，六种写法 · 信号与系统", "url": "https://opensci.icu/examples/signals/" },
+              { "@type": "ListItem", "position": 6, "name": "图像的证词 · 编辑报告", "url": "https://opensci.icu/examples/editorial/" },
+              { "@type": "ListItem", "position": 7, "name": "华东地区气温变化 · 数据汇报", "url": "https://opensci.icu/examples/east-climate/" }
+            ]
           },
           {
             "@type": "FAQPage",
@@ -123,7 +142,7 @@
                 "name": "能导出 PDF 或 PowerPoint 吗？",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "在任意 deck 地址后加 ?print=1，再用浏览器打印成 16:9 的 PDF。项目本身不填 .pptx 模板；必须交付可编辑的 PowerPoint 时，用内置的 <code>pptx-export</code> 技能：它把设计好的页面重建为原生文本、形状、图片与图表，而不是整页截图；动效、3D 与交互会转为静态状态。"
+                  "text": "在任意 deck 地址后加 ?print=1，再用浏览器打印成 16:9 的 PDF。项目本身不填 .pptx 模板；必须交付可编辑的 PowerPoint 时，用内置的 pptx-export 技能：它把设计好的页面重建为原生文本、形状、图片与图表，而不是整页截图；动效、3D 与交互会转为静态状态。"
                 }
               },
               {
@@ -182,7 +201,7 @@
           <a class="masthead__lang" href="./en/" hreflang="en" lang="en">EN</a>
           <a
             class="masthead__github"
-            href="https://github.com/Neiyako/opensci-presentation"
+            href="https://github.com/Neiyako/opensci-skills"
             rel="noopener"
             >GitHub ↗</a
           >
@@ -238,7 +257,7 @@
             </div>
 
             <p class="hero__links mono">
-              <a href="https://github.com/Neiyako/opensci-presentation" rel="noopener">GitHub ↗</a>
+              <a href="https://github.com/Neiyako/opensci-skills" rel="noopener">GitHub ↗</a>
               <span aria-hidden="true">/</span>
               <a href="#skills">23 个技能</a>
               <span aria-hidden="true">/</span>
@@ -292,6 +311,8 @@
                 alt="河口微塑料科研案例封面"
                 width="1200"
                 height="675"
+                fetchpriority="high"
+                decoding="async"
               />
               <figcaption>
                 <span class="mono">A / RESEARCH</span>
@@ -364,7 +385,7 @@
             </ul>
             <div class="plate__actions">
               <a class="btn btn--field" href="examples/scientific/">查看案例<span aria-hidden="true">↗</span></a>
-              <a class="plate__source mono" href="https://github.com/Neiyako/opensci-presentation/tree/main/examples/scientific" rel="noopener">源码 ↗</a>
+              <a class="plate__source mono" href="https://github.com/Neiyako/opensci-skills/tree/main/examples/scientific" rel="noopener">源码 ↗</a>
               <span class="plate__dir mono">examples/scientific</span>
             </div>
           </div>
@@ -470,7 +491,7 @@
             </ul>
             <div class="plate__actions">
               <a class="btn btn--field" href="examples/robotics/">查看案例<span aria-hidden="true">↗</span></a>
-              <a class="plate__source mono" href="https://github.com/Neiyako/opensci-presentation/tree/main/examples/robotics" rel="noopener">源码 ↗</a>
+              <a class="plate__source mono" href="https://github.com/Neiyako/opensci-skills/tree/main/examples/robotics" rel="noopener">源码 ↗</a>
               <span class="plate__dir mono">examples/robotics</span>
             </div>
           </div>
@@ -493,7 +514,7 @@
             </ul>
             <div class="plate__actions">
               <a class="btn btn--field" href="examples/product/">查看案例<span aria-hidden="true">↗</span></a>
-              <a class="plate__source mono" href="https://github.com/Neiyako/opensci-presentation/tree/main/examples/product" rel="noopener">源码 ↗</a>
+              <a class="plate__source mono" href="https://github.com/Neiyako/opensci-skills/tree/main/examples/product" rel="noopener">源码 ↗</a>
               <span class="plate__dir mono">examples/product</span>
             </div>
           </div>
@@ -573,7 +594,7 @@
                 </ul>
                 <div class="index-card__links">
                   <a href="examples/journal/">在线体验 ↗</a>
-                  <a href="https://github.com/Neiyako/opensci-presentation/tree/main/examples/journal" rel="noopener">源码 ↗</a>
+                  <a href="https://github.com/Neiyako/opensci-skills/tree/main/examples/journal" rel="noopener">源码 ↗</a>
                 </div>
               </div>
             </article>
@@ -600,7 +621,7 @@
                 </ul>
                 <div class="index-card__links">
                   <a href="examples/signals/">在线体验 ↗</a>
-                  <a href="https://github.com/Neiyako/opensci-presentation/tree/main/examples/signals" rel="noopener">源码 ↗</a>
+                  <a href="https://github.com/Neiyako/opensci-skills/tree/main/examples/signals" rel="noopener">源码 ↗</a>
                 </div>
               </div>
             </article>
@@ -627,7 +648,7 @@
                 </ul>
                 <div class="index-card__links">
                   <a href="examples/editorial/">在线体验 ↗</a>
-                  <a href="https://github.com/Neiyako/opensci-presentation/tree/main/examples/editorial" rel="noopener">源码 ↗</a>
+                  <a href="https://github.com/Neiyako/opensci-skills/tree/main/examples/editorial" rel="noopener">源码 ↗</a>
                 </div>
               </div>
             </article>
@@ -654,7 +675,7 @@
                 </ul>
                 <div class="index-card__links">
                   <a href="examples/east-climate/">在线体验 ↗</a>
-                  <a href="https://github.com/Neiyako/opensci-presentation/tree/main/examples/east-climate" rel="noopener">源码 ↗</a>
+                  <a href="https://github.com/Neiyako/opensci-skills/tree/main/examples/east-climate" rel="noopener">源码 ↗</a>
                 </div>
               </div>
             </article>
@@ -818,7 +839,7 @@
               <a class="engine-card" href="./SKILL.md">
                 <span class="engine-card__num mono">06</span>
                 <h3>Agent Skills</h3>
-                <p>一个主技能加二十一个子技能，按任务触发读取，不一次性塞进上下文。</p>
+                <p>一个主技能加二十二个子技能，按任务触发读取，不一次性塞进上下文。</p>
                 <span class="engine-card__meta mono">23 SKILLS · ON DEMAND ↗</span>
               </a>
             </div>
@@ -1173,11 +1194,11 @@ npm run build   # 静态构建到 dist/</code></pre>
               <a href="#skills"><span class="mono">02</span>浏览技能</a>
               <a href="./docs/zh-CN/install.md"><span class="mono">03</span>安装与部署</a>
               <a href="./docs/install.md" hreflang="en" lang="en"><span class="mono">04</span>English docs</a>
-              <a href="https://github.com/Neiyako/opensci-presentation" rel="noopener"
+              <a href="https://github.com/Neiyako/opensci-skills" rel="noopener"
                 ><span class="mono">05</span>GitHub 仓库 ↗</a
               >
               <a
-                href="https://github.com/Neiyako/opensci-presentation/blob/main/CONTRIBUTING.md"
+                href="https://github.com/Neiyako/opensci-skills/blob/main/CONTRIBUTING.md"
                 rel="noopener"
                 ><span class="mono">06</span>贡献指南 ↗</a
               >
@@ -1315,7 +1336,7 @@ npm run build   # 静态构建到 dist/</code></pre>
           </div>
           <div>
             <p class="mono">PROJECT</p>
-            <a href="https://github.com/Neiyako/opensci-presentation" rel="noopener">GitHub ↗</a>
+            <a href="https://github.com/Neiyako/opensci-skills" rel="noopener">GitHub ↗</a>
             <a href="./README.md">README</a>
             <a href="#faq">问答 FAQ</a>
             <a href="./CONTRIBUTING.md">贡献指南</a>
@@ -1335,7 +1356,7 @@ npm run build   # 静态构建到 dist/</code></pre>
         <span class="mono footer__base-links">
           <a href="https://opensci.icu/">LIVE DEMO</a> ·
           <a href="./en/" hreflang="en" lang="en">ENGLISH</a> ·
-          <a href="https://github.com/Neiyako/opensci-presentation" rel="noopener">GITHUB</a>
+          <a href="https://github.com/Neiyako/opensci-skills" rel="noopener">GITHUB</a>
         </span>
       </div>
     </footer>

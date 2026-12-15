@@ -5,6 +5,17 @@
   "type": "module",
   "description": "OpenSci Presentation — an AI-native art direction and frontend presentation system for decks and responsive editorial reports",
   "license": "MIT",
+  "homepage": "https://opensci.icu/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Neiyako/opensci-skills.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Neiyako/opensci-skills/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "dev": "vite --host 127.0.0.1 --port 5173",
     "build": "tsc --noEmit && vite build",
@@ -29,7 +40,7 @@
     "acqas:pressure": "node scripts/acqas-pressure.mjs --all",
     "test": "playwright test",
     "check": "tsc --noEmit && node scripts/check-project.mjs && node scripts/check-seo.mjs && node scripts/check-assets.mjs --all && node scripts/build-style-atlas.mjs --check && node scripts/fetch-style-atlas-assets.mjs --check && node scripts/acqas.mjs selftest",
-    "verify": "npm run check && npm run test && npm run qa && npm run build",
+    "verify": "npm run check && npm run test && npm run qa && npm run build && npm run audit:links",
     "install:skills": "bash scripts/install-skills.sh",
     "export:pptx": "node scripts/export-pptx.mjs",
     "motion:audit": "node scripts/motion-audit.mjs",
